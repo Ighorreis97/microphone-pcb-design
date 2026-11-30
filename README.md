@@ -1,5 +1,7 @@
 # Custom microphone PCB design
 
+[Engineering portfolio](https://github.com/Ighorreis97) · KiCad · analog electronics · PCB fabrication
+
 **KiCad · two-layer PCB routing · analog electronics · hardware integration**
 
 A personal hardware design project adapting a reference microphone preamplifier design into a routed PCB in KiCad. The routed KiCad layout brings together analog signal-conditioning components, a power-conversion module, connectors and mechanical mounting features on a single board.
