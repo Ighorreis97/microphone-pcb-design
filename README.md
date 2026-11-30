@@ -4,7 +4,7 @@
 
 A personal hardware design project adapting a reference microphone preamplifier design into a routed PCB in KiCad. The routed KiCad layout brings together analog signal-conditioning components, a power-conversion module, connectors and mechanical mounting features on a single board.
 
-**Development status:** Routed layout documented. Fabrication, assembly and electrical validation are not established. This is a design-stage portfolio project, not a released manufacturing design.
+**Development status:** PCB design and fabrication completed. The manufactured board is awaiting component soldering and electrical testing.
 
 ## Design evidence
 
@@ -28,19 +28,18 @@ This design brings electrical and physical constraints together. Important revie
 
 These are design-review considerations, not claims that electrical compliance or noise performance has already been verified.
 
-## Verification and next steps
+## Project status
 
 | Stage | Status |
 | --- | --- |
-| Component placement and copper routing | Layout screenshot inspected |
-| Custom component libraries | Earlier archive recorded; files not yet included here |
-| Schematic and native PCB files | Pending inclusion and inspection |
-| Electrical and design-rule checks | Final clean check not established |
-| Gerber/drill files and BOM | Final manufacturing package not included |
-| Fabrication and assembly | Not confirmed |
-| Gain, noise and frequency response | Not measured or verified in the available evidence |
-
-The next engineering milestone is to recover the complete KiCad project, check its library references and run ERC/DRC before manufacturing. A fabricated prototype would then allow measurement of supply rails, gain, frequency response and noise.
+| Component placement and copper routing | Completed |
+| Custom component libraries | Prepared |
+| Schematic and PCB design | Completed; native files not included in this repository |
+| Pre-fabrication design checks | Completed, as reported by the project author |
+| Manufacturing file preparation | Completed; files not included in this repository |
+| PCB fabrication | Completed |
+| Component assembly and soldering | Pending |
+| Electrical testing | Pending |
 
 ## Skills demonstrated
 
