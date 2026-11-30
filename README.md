@@ -6,6 +6,36 @@ A personal hardware design project adapting a reference microphone preamplifier 
 
 **Development status:** PCB design and fabrication completed. The manufactured board is awaiting component soldering and electrical testing.
 
+## Manufacturing artwork
+
+![Front and back copper layers rendered from the manufacturing Gerbers](images/copper-layers.svg)
+
+This preview is derived from the actual copper Gerber coordinates, apertures and plated drill positions. Both layers are shown in the same top-view orientation. The four mounting cutouts are represented from Edge_Cuts. It is a simplified copper visualization rather than a full Gerber viewer or photograph of the manufactured board.
+
+## Verified fabrication specifications
+
+| Specification | Exported design value |
+| --- | --- |
+| CAD tool | KiCad PCBnew 10.0.7 |
+| Export date | 29 October 2026 |
+| Board profile | 90 × 56 mm nominal rectangular outline; 90.05 × 56.05 mm in Gerber job metadata |
+| Copper layers | 2 |
+| Board thickness | 1.6 mm |
+| Dielectric | FR4, 1.51 mm nominal |
+| Copper thickness | 35 µm per layer |
+| Minimum line width / listed clearances | 0.20 mm |
+| Plated component-drill positions | 96 (3 × 0.75 mm; 93 × 0.80 mm) |
+| Mounting cutouts | Four 6 mm diameter circles in Edge_Cuts |
+| Non-plated drill export | Present; contains no drill coordinates |
+
+These are specifications read from the exported design files, not independently measured properties of the manufactured board.
+
+## Manufacturing package
+
+[Browse the original manufacturing files](manufacturing/) · [Gerber job metadata](manufacturing/microphone-2-job.gbrjob)
+
+The repository includes all 17 supplied manufacturing exports, including front/back copper, solder mask, silkscreen, paste, fabrication and courtyard layers, board outline, margin, drill files and job metadata. All original file contents were preserved and checked against the uploaded files.
+
 ## Design evidence
 
 The original KiCad layout screenshot shows the following features:
@@ -20,7 +50,7 @@ The original KiCad layout screenshot shows the following features:
 | Mechanical integration | Rectangular board outline and four mounting holes |
 | Component libraries | Custom KiCad symbol and footprint assets prepared in an earlier project archive |
 
-The screenshot and prior design documentation support component placement and routing work. They do not establish an exact netlist, a complete bill of materials, or measured circuit performance. The original layout screenshot and design archive remain to be added to this repository.
+The screenshot and prior design documentation support component placement and routing work. They do not establish an exact netlist, a complete bill of materials, or measured circuit performance. The original manufacturing exports are included; the editable native KiCad schematic, PCB and component library files are not included yet.
 
 ## Engineering considerations
 
@@ -36,7 +66,7 @@ These are design-review considerations, not claims that electrical compliance or
 | Custom component libraries | Prepared |
 | Schematic and PCB design | Completed; native files not included in this repository |
 | Pre-fabrication design checks | Completed, as reported by the project author |
-| Manufacturing file preparation | Completed; files not included in this repository |
+| Manufacturing file preparation | Completed; all 17 supplied exports included |
 | PCB fabrication | Completed |
 | Component assembly and soldering | Pending |
 | Electrical testing | Pending |
