@@ -6,6 +6,12 @@ A personal hardware design project adapting a reference microphone preamplifier 
 
 **Development status:** PCB design and fabrication completed. The manufactured board is awaiting component soldering and electrical testing.
 
+## Full PCB layout
+
+![Complete microphone preamplifier PCB layout](images/pcb.png)
+
+Full PCB design showing component placement, copper routing, connectors, board outline and mechanical mounting features.
+
 ## Manufacturing artwork
 
 ![Front and back copper layers rendered from the manufacturing Gerbers](images/copper-layers.svg)
