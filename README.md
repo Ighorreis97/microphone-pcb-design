@@ -79,6 +79,10 @@ These are design-review considerations, not claims that electrical compliance or
 | Component assembly and soldering | Pending |
 | Electrical testing | Pending |
 
+## Next validation milestone
+
+The next step is physical assembly and electrical characterization, not another layout illustration. Before powering the board, inspect component orientation, solder joints, supply-to-ground continuity and the schematic against the reference design. Verify supply rails with a current-limited source and an appropriate test setup; only then measure gain, frequency response and output noise using known input signals. Record test conditions, instruments, observed values and photographs. No measurements are claimed until the manufactured board has been assembled and tested.
+
 ## Skills demonstrated
 
 - Using KiCad for component placement and PCB routing.
